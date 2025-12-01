@@ -1,0 +1,23 @@
+
+node_modules/
+
+
+dist/
+build/
+
+
+src/test/
+
+
+**/temp/
+
+# Uploaded files
+server/uploads/
+
+# Environment variables
+.env
+.env.local
+
+# Azure Face UI bundle (optional - uncomment to track in git)
+# client/public/azure-face-ui/bundle.js
+# client/public/azure-face-ui/bundle.js.map
